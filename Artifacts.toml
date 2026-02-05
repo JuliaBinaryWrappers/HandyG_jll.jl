@@ -1,0 +1,178 @@
+[[HandyG]]
+arch = "aarch64"
+git-tree-sha1 = "d4d5ab01583021215dddbac832438f1a93313c7b"
+libgfortran_version = "5.0.0"
+os = "macos"
+
+    [[HandyG.download]]
+    sha256 = "990e1128f14d51a5c1ca0b661e9292af9374247154e1ca9d1ad65677eedc2975"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.aarch64-apple-darwin-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "aarch64"
+git-tree-sha1 = "4828a563e53a8c4d48fa33268aa7aa145fce1283"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "7b1c825c0464cdbc07414b872e91f31f8fe70afaac59228ccefbc4757ca48a8c"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.aarch64-linux-gnu-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "aarch64"
+git-tree-sha1 = "34885634d8f94dd4c93381e227752eebcfd29324"
+libc = "musl"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "b719675740ae05629309a61d2646e5318fa2d0ddc9ad25212ba657e301159164"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.aarch64-linux-musl-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "aarch64"
+git-tree-sha1 = "d69c43263da40c6f871d6ce5ebc5da62e9f7f44c"
+libgfortran_version = "5.0.0"
+os = "freebsd"
+
+    [[HandyG.download]]
+    sha256 = "33d932ef7373964c94d5241fadb97cef6b3cf07a68b1873a2e501aa1c305e461"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.aarch64-unknown-freebsd-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "105bf76aeeddf9b332f50a7dcc83ee6a8621393a"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "3738832b44e5eedaef60858f574dfe471de4966da528f79307de9a751ca5cc33"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "ebdc287d6aafa3a603cef0117875e2526d1d00b2"
+libc = "musl"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "fcc5b49631ef925e55b07bc9bd3038a76cc249182181a209e0db79a73c81a052"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.armv6l-linux-musleabihf-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "3bfecc2935ba53485fa02a1b082b5e3d94053326"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "29c0b663abee7a0ce6673735e263411b3da9fc36c33d3e090451e2e9cf4e561a"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "91e284a62874edb81ad6130b45ab49f41f5a3b09"
+libc = "musl"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "2b815e20ca9dea567e5b4e6a531c965b3eff6ce5b1076520707deb9bb19247de"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.armv7l-linux-musleabihf-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "i686"
+git-tree-sha1 = "993c6f603d02e3e5a78cde526cebd944edd84ef9"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "33db7011f2c646f8d6ad20de55590fdcc3192846bd4cd9253ac2839957388114"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.i686-linux-gnu-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "i686"
+git-tree-sha1 = "2adab7084b8e0d74b705c3ad906899829e717f40"
+libc = "musl"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "52a1552c25faf777cf08116812581505e772e0e5710508d31c33c5344f348a67"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.i686-linux-musl-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "i686"
+git-tree-sha1 = "a7a7904b9a84bbfcffc55a368ac28bea422ef7e6"
+libgfortran_version = "5.0.0"
+os = "windows"
+
+    [[HandyG.download]]
+    sha256 = "d42e3b7ea744ba17811137eb2bad54ad08b0d67c88ee725c812a55e23ac71b58"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.i686-w64-mingw32-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "powerpc64le"
+git-tree-sha1 = "6b25700c8d3dfb9d16eb772ff61ed5e6601e4705"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "b8fa2f3346bea0b4fca12be7b83c87345c1af17ff9402a760e0571963efef7ea"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.powerpc64le-linux-gnu-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "riscv64"
+git-tree-sha1 = "d9db510f9454082382109170a05c4fd1bd521f85"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "25cddfb8172df9d18328720d0731dc02f413592d9a023cf740590e5224c5b602"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.riscv64-linux-gnu-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "x86_64"
+git-tree-sha1 = "82cbfc3efda4bc75ba01fbfb106670af2bdb3102"
+libgfortran_version = "5.0.0"
+os = "macos"
+
+    [[HandyG.download]]
+    sha256 = "76b56ff06a2c6e037fed4ec1130deda5d77cd16fcfc6a3e0eac782849a434136"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.x86_64-apple-darwin-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "x86_64"
+git-tree-sha1 = "f1564889524a2620054e82c25faa343b53c290cc"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "5796ea22b76624f2450602d067509cb491fc358f7bcc48da6518648aa6a845d2"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.x86_64-linux-gnu-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "x86_64"
+git-tree-sha1 = "29e1b61a224906e58491628f0b8d4a911a28a9e5"
+libc = "musl"
+libgfortran_version = "5.0.0"
+os = "linux"
+
+    [[HandyG.download]]
+    sha256 = "e32403e8be99e4b3aa548e54e3358b8b8143e039dd070d17c591fbd5aeb230d8"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.x86_64-linux-musl-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "x86_64"
+git-tree-sha1 = "4ea8d57a83cf3bee53dc005e2b19c3f6672db9f8"
+libgfortran_version = "5.0.0"
+os = "freebsd"
+
+    [[HandyG.download]]
+    sha256 = "9dd27aa487383b36b09db538e7614c606605ad154111f2d6cd87dec3e5d5c66f"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.x86_64-unknown-freebsd-libgfortran5.tar.gz"
+[[HandyG]]
+arch = "x86_64"
+git-tree-sha1 = "5522b6757974a0e41368de0e528d45c78669d3f6"
+libgfortran_version = "5.0.0"
+os = "windows"
+
+    [[HandyG.download]]
+    sha256 = "95ab890816860b2247797f1b178ffec51b71c6e54e40feaa5589d9cb9a4e4cdd"
+    url = "https://github.com/JuliaBinaryWrappers/HandyG_jll.jl/releases/download/HandyG-v0.2.0+0/HandyG.v0.2.0.x86_64-w64-mingw32-libgfortran5.tar.gz"
